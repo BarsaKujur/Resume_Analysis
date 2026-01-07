@@ -1,0 +1,360 @@
+.salary-forecast {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  
+  .forecast-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .forecast-header h2 {
+    margin: 0;
+    color: #333;
+  }
+  
+  .year-selector {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .year-selector label {
+    font-weight: 600;
+    color: #666;
+  }
+  
+  .year-selector select {
+    padding: 0.5rem 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    background: white;
+  }
+  
+  .year-selector select:focus {
+    outline: none;
+    border-color: #667eea;
+  }
+  
+  .current-estimate {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .current-estimate h3 {
+    margin: 0 0 1rem;
+    font-size: 1.2rem;
+  }
+  
+  .big-number {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 1rem 0;
+  }
+  
+  .confidence {
+    margin: 1rem 0 0;
+    opacity: 0.9;
+    font-size: 0.95rem;
+  }
+  
+  .growth-factors {
+    margin: 2rem 0;
+  }
+  
+  .growth-factors h3 {
+    margin-bottom: 1rem;
+    color: #333;
+  }
+  
+  .factors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+  
+  .factor-card {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+  }
+  
+  .factor-label {
+    display: block;
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .factor-value {
+    display: block;
+    color: #667eea;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .chart-container {
+    margin: 2rem 0;
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 12px;
+  }
+  
+  .chart-container h3 {
+    margin: 0 0 1.5rem;
+    color: #333;
+  }
+  
+  .forecast-table {
+    margin: 2rem 0;
+  }
+  
+  .forecast-table h3 {
+    margin-bottom: 1rem;
+    color: #333;
+  }
+  
+  .table-wrapper {
+    overflow-x: auto;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  thead {
+    background: #667eea;
+    color: white;
+  }
+  
+  th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+  }
+  
+  td {
+    padding: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  tbody tr:hover {
+    background: #f5f5f5;
+  }
+  
+  .level-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    background: #e3f2fd;
+    color: #1976d2;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  
+  .salary-cell {
+    font-weight: bold;
+    color: #2e7d32;
+    font-size: 1.1rem;
+  }
+  
+  .positive {
+    color: #4caf50;
+    font-weight: 600;
+  }
+  
+  .insights {
+    margin: 2rem 0;
+  }
+  
+  .insights h3 {
+    margin-bottom: 1.5rem;
+    color: #333;
+  }
+  
+  .insights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .insight-card {
+    display: flex;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: #f9f9f9;
+    border-radius: 12px;
+    border-left: 4px solid #667eea;
+  }
+  
+  .insight-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+  }
+  
+  .insight-content {
+    flex: 1;
+  }
+  
+  .insight-content strong {
+    display: block;
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+  }
+  
+  .insight-content p {
+    margin: 0;
+    color: #666;
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+  
+  .market-note {
+    margin: 2rem 0 0;
+    padding: 1rem;
+    background: #fff3e0;
+    border-left: 4px solid #ff9800;
+    border-radius: 8px;
+    color: #e65100;
+    font-size: 0.9rem;
+  }
+  
+  .market-note strong {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+.salary-forecast .loading {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: white;
+  border-radius: 20px;
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+.salary-forecast .loading-spinner {
+  width: 60px;
+  height: 60px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1.5rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.salary-forecast .loading p {
+  color: #666;
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.salary-forecast .error-container {
+  background: white;
+  padding: 3rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+.salary-forecast .error-container h3 {
+  color: #d32f2f;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.salary-forecast .error-container p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.salary-forecast .retry-button {
+  padding: 0.9rem 2.2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.salary-forecast .retry-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(102, 126, 234, 0.4);
+}
+
+.salary-forecast .retry-button:active {
+  transform: translateY(0);
+}
+.factors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.factor-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  border: 2px solid #e0e0e0;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.factor-card:hover {
+  border-color: #667eea;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.15);
+}
+
+.factor-icon {
+  font-size: 2rem;
+  display: block;
+}
+
+.factor-label {
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: block;
+}
+
+.factor-value {
+  color: #667eea;
+  font-size: 1.3rem;
+  font-weight: 700;
+  display: block;
+}

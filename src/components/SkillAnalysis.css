@@ -1,0 +1,451 @@
+
+.skill-analysis-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.skill-gap-section {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 0.6s ease;
+}
+
+.skill-gap-section h2 {
+  margin: 0 0 1.5rem;
+  color: #333;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.match-score-container {
+  margin-bottom: 2rem;
+}
+
+.match-score-label {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+}
+
+.progress-bar-container {
+  position: relative;
+  height: 35px;
+  background: #f0f0f0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4CAF50 0%, #8BC34A 100%);
+  border-radius: 18px;
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.3);
+}
+
+.progress-percentage {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #333;
+  z-index: 2;
+  text-shadow: 0 1px 3px rgba(255, 255, 255, 0.8);
+}
+
+.skills-section {
+  margin-bottom: 2rem;
+}
+
+.skills-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  font-size: 1.3rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.skills-count {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.skill-badge {
+  padding: 0.65rem 1.2rem;
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  color: #1976d2;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  cursor: default;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.1);
+}
+
+.skill-badge:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.25);
+  border-color: #1976d2;
+}
+
+.skills-to-learn-section {
+  margin-bottom: 2rem;
+}
+
+.skills-to-learn-section .skills-header {
+  color: #d32f2f;
+}
+
+.skills-to-learn-section .skill-badge {
+  background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+  color: #c62828;
+  box-shadow: 0 2px 8px rgba(211, 47, 47, 0.1);
+}
+
+.skills-to-learn-section .skill-badge:hover {
+  border-color: #d32f2f;
+  box-shadow: 0 4px 12px rgba(211, 47, 47, 0.25);
+}
+
+.skills-to-learn-section .skills-count {
+  background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+}
+
+/* Learning Roadmap */
+.learning-roadmap {
+  margin-top: 2rem;
+}
+
+.learning-roadmap h3 {
+  margin: 0 0 1rem;
+  color: #333;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.roadmap-subtitle {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  font-weight: 400;
+}
+
+.roadmap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.roadmap-item {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  border-radius: 16px;
+  padding: 1.75rem;
+  border-left: 5px solid #667eea;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.roadmap-item:hover {
+  transform: translateX(8px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  border-left-width: 8px;
+}
+
+.roadmap-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.roadmap-number {
+  font-size: 0.85rem;
+  color: #999;
+  font-weight: 600;
+  background: #f0f0f0;
+  padding: 0.3rem 0.7rem;
+  border-radius: 12px;
+}
+
+.roadmap-skill-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #333;
+  flex: 1;
+}
+
+.priority-badge {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.priority-badge.high {
+  background: linear-gradient(135deg, #ff5252 0%, #f44336 100%);
+  color: white;
+}
+
+.priority-badge.medium {
+  background: linear-gradient(135deg, #ffa726 0%, #fb8c00 100%);
+  color: white;
+}
+
+.priority-badge.low {
+  background: linear-gradient(135deg, #66bb6a 0%, #43a047 100%);
+  color: white;
+}
+
+.roadmap-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.time-estimate {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.time-estimate::before {
+  content: '⏱️';
+  font-size: 1.1rem;
+}
+
+.learning-resources {
+  margin-top: 1rem;
+}
+
+.learning-resources-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.learning-resources-title::before {
+  content: '📚';
+  font-size: 1.2rem;
+}
+
+.resources-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.resources-list li {
+  padding: 0.6rem 0.8rem;
+  background: white;
+  border-radius: 8px;
+  color: #555;
+  font-size: 0.9rem;
+  border-left: 3px solid #667eea;
+  transition: all 0.2s ease;
+}
+
+.resources-list li:hover {
+  transform: translateX(5px);
+  background: #f8f9ff;
+  border-left-width: 5px;
+}
+
+.resources-list li::before {
+  content: '•';
+  color: #667eea;
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.loading-container {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: white;
+}
+
+.loading-spinner {
+  width: 60px;
+  height: 60px;
+  border: 5px solid rgba(255, 255, 255, 0.2);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1.5rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-text {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.error-container {
+  background: white;
+  padding: 3rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.error-container h3 {
+  color: #d32f2f;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.error-container p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.retry-button {
+  padding: 0.9rem 2.2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.retry-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(102, 126, 234, 0.4);
+}
+
+.retry-button:active {
+  transform: translateY(0);
+}
+
+.skill-analysis-footer {
+  text-align: center;
+  padding: 2rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.skill-badge {
+  animation: fadeInUp 0.4s ease backwards;
+}
+
+.skill-badge:nth-child(1) { animation-delay: 0.05s; }
+.skill-badge:nth-child(2) { animation-delay: 0.1s; }
+.skill-badge:nth-child(3) { animation-delay: 0.15s; }
+.skill-badge:nth-child(4) { animation-delay: 0.2s; }
+.skill-badge:nth-child(5) { animation-delay: 0.25s; }
+.skill-badge:nth-child(6) { animation-delay: 0.3s; }
+.skill-badge:nth-child(7) { animation-delay: 0.35s; }
+.skill-badge:nth-child(8) { animation-delay: 0.4s; }
+.skill-badge:nth-child(9) { animation-delay: 0.45s; }
+.skill-badge:nth-child(10) { animation-delay: 0.5s; }
+
+.roadmap-item {
+  animation: fadeInUp 0.5s ease backwards;
+}
+
+.roadmap-item:nth-child(1) { animation-delay: 0.1s; }
+.roadmap-item:nth-child(2) { animation-delay: 0.2s; }
+.roadmap-item:nth-child(3) { animation-delay: 0.3s; }
+.roadmap-item:nth-child(4) { animation-delay: 0.4s; }
+.roadmap-item:nth-child(5) { animation-delay: 0.5s; }
+
+@media (max-width: 768px) {
+  .skill-analysis-container {
+    padding: 1rem;
+  }
+
+  .skill-gap-section {
+    padding: 1.5rem;
+  }
+
+  .skill-gap-section h2 {
+    font-size: 1.4rem;
+  }
+
+  .skills-grid {
+    gap: 0.5rem;
+  }
+
+  .skill-badge {
+    padding: 0.55rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .roadmap-item {
+    padding: 1.25rem;
+  }
+
+  .roadmap-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .roadmap-skill-name {
+    font-size: 1.2rem;
+  }
+
+  .priority-badge {
+    align-self: flex-start;
+  }
+}
