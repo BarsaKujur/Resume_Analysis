@@ -1,0 +1,25 @@
+{
+  "name": "career-intelligence-backend",
+  "version": "1.0.0",
+  "description": "AI Career Intelligence Platform - Backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "mammoth": "^1.11.0",
+    "mongoose": "^8.21.0",
+    "multer": "^1.4.5-lts.1",
+    "natural": "^6.12.0",
+    "pdf-parse": "^1.1.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

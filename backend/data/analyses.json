@@ -1,0 +1,1781 @@
+[
+  {
+    "analysisId": "47c741be-b507-4d12-b964-63ceed36013d",
+    "userId": "6eeacef3-2173-41a7-b4d8-7aedc34fb2d3",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "estimatedTime": "1-2 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Bootcamp",
+          "Official JavaScript Documentation"
+        ],
+        "skill": "JavaScript"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Bootcamp",
+          "Official Data Structures Documentation"
+        ],
+        "skill": "Data Structures"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Bootcamp",
+          "Official Algorithms Documentation"
+        ],
+        "skill": "Algorithms"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Bootcamp",
+          "Official OOP Documentation"
+        ],
+        "skill": "OOP"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Bootcamp",
+          "Official REST API Documentation"
+        ],
+        "skill": "REST API"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Testing Specialization",
+          "Udemy: Complete Testing Bootcamp",
+          "Official Testing Documentation"
+        ],
+        "skill": "Testing"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "low",
+        "resources": [
+          "Coursera: Agile Specialization",
+          "Udemy: Complete Agile Bootcamp",
+          "Official Agile Documentation"
+        ],
+        "skill": "Agile"
+      }
+    ],
+    "createdAt": "2025-12-30T07:28:21.325Z"
+  },
+  {
+    "analysisId": "b00e2ef9-1103-411d-9c3c-7ded202b19c0",
+    "userId": "6eeacef3-2173-41a7-b4d8-7aedc34fb2d3",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "estimatedTime": "1-2 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Bootcamp",
+          "Official JavaScript Documentation"
+        ],
+        "skill": "JavaScript"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Bootcamp",
+          "Official Data Structures Documentation"
+        ],
+        "skill": "Data Structures"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Bootcamp",
+          "Official Algorithms Documentation"
+        ],
+        "skill": "Algorithms"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Bootcamp",
+          "Official OOP Documentation"
+        ],
+        "skill": "OOP"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Bootcamp",
+          "Official REST API Documentation"
+        ],
+        "skill": "REST API"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Testing Specialization",
+          "Udemy: Complete Testing Bootcamp",
+          "Official Testing Documentation"
+        ],
+        "skill": "Testing"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "low",
+        "resources": [
+          "Coursera: Agile Specialization",
+          "Udemy: Complete Agile Bootcamp",
+          "Official Agile Documentation"
+        ],
+        "skill": "Agile"
+      }
+    ],
+    "createdAt": "2025-12-30T07:28:21.334Z"
+  },
+  {
+    "analysisId": "4855fd12-a953-4df2-9fbf-c160a47e7884",
+    "userId": "6eeacef3-2173-41a7-b4d8-7aedc34fb2d3",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "estimatedTime": "1-2 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Bootcamp",
+          "Official JavaScript Documentation"
+        ],
+        "skill": "JavaScript"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Bootcamp",
+          "Official Data Structures Documentation"
+        ],
+        "skill": "Data Structures"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Bootcamp",
+          "Official Algorithms Documentation"
+        ],
+        "skill": "Algorithms"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Bootcamp",
+          "Official OOP Documentation"
+        ],
+        "skill": "OOP"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Bootcamp",
+          "Official REST API Documentation"
+        ],
+        "skill": "REST API"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Testing Specialization",
+          "Udemy: Complete Testing Bootcamp",
+          "Official Testing Documentation"
+        ],
+        "skill": "Testing"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "low",
+        "resources": [
+          "Coursera: Agile Specialization",
+          "Udemy: Complete Agile Bootcamp",
+          "Official Agile Documentation"
+        ],
+        "skill": "Agile"
+      }
+    ],
+    "createdAt": "2025-12-30T07:28:45.755Z"
+  },
+  {
+    "analysisId": "d1603cbd-fa8c-41f7-a0ce-93344ab8852d",
+    "userId": "bddd0b34-8c5f-469e-a89a-cdc03ca62063",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "estimatedTime": "1-2 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Bootcamp",
+          "Official JavaScript Documentation"
+        ],
+        "skill": "JavaScript"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Bootcamp",
+          "Official Data Structures Documentation"
+        ],
+        "skill": "Data Structures"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "high",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Bootcamp",
+          "Official Algorithms Documentation"
+        ],
+        "skill": "Algorithms"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Bootcamp",
+          "Official OOP Documentation"
+        ],
+        "skill": "OOP"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Bootcamp",
+          "Official REST API Documentation"
+        ],
+        "skill": "REST API"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Testing Specialization",
+          "Udemy: Complete Testing Bootcamp",
+          "Official Testing Documentation"
+        ],
+        "skill": "Testing"
+      },
+      {
+        "estimatedTime": "3-6 months",
+        "priority": "low",
+        "resources": [
+          "Coursera: Agile Specialization",
+          "Udemy: Complete Agile Bootcamp",
+          "Official Agile Documentation"
+        ],
+        "skill": "Agile"
+      }
+    ],
+    "createdAt": "2025-12-30T11:59:56.102Z"
+  },
+  {
+    "analysisId": "5d524c8e-7ed4-44f1-b924-73c06be2b8d6",
+    "userId": "d0c1c898-9c24-4c40-8208-3b927edcdbd9",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2025-12-31T03:40:08.406Z"
+  },
+  {
+    "analysisId": "cbe9f8cb-fea6-4f32-88a8-4aa8cbb6914d",
+    "userId": "d0c1c898-9c24-4c40-8208-3b927edcdbd9",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2025-12-31T03:40:08.420Z"
+  },
+  {
+    "analysisId": "ec185515-51b6-44dd-94ef-152c8d2dc6ef",
+    "userId": "5e431fe3-c26d-4c38-ae0c-82001c5def24",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2025-12-31T03:40:50.274Z"
+  },
+  {
+    "analysisId": "ff28bb6e-141e-42e2-a93a-d5ff9787023a",
+    "userId": "5e431fe3-c26d-4c38-ae0c-82001c5def24",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2025-12-31T03:40:50.282Z"
+  },
+  {
+    "analysisId": "fcc5d127-9761-4afc-a20a-e72162c9e2ea",
+    "userId": "1fa472a0-a00b-44fa-af96-574709c14185",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "TypeScript",
+      "Redux",
+      "Webpack",
+      "Responsive Design",
+      "REST API"
+    ],
+    "skillMatch": 40,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "TypeScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: TypeScript Specialization",
+          "Udemy: Complete TypeScript Course",
+          "Official TypeScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Redux",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Redux Specialization",
+          "Udemy: Complete Redux Course",
+          "Official Redux Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "Webpack",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Webpack Specialization",
+          "Udemy: Complete Webpack Course",
+          "Official Webpack Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "Responsive Design",
+        "priority": "low",
+        "resources": [
+          "Coursera: Responsive Design Specialization",
+          "Udemy: Complete Responsive Design Course",
+          "Official Responsive Design Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2025-12-31T16:16:05.983Z"
+  },
+  {
+    "analysisId": "4e247531-3a9b-4ac7-bd65-f3b69088dbaa",
+    "userId": "1bcbec36-20dd-45db-9dfe-03df4c12edb2",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:12:52.952Z"
+  },
+  {
+    "analysisId": "0f3cec28-529d-4da8-b413-add551c4467f",
+    "userId": "336c09da-53e1-4498-a3ac-68dd5feeea68",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:15:36.457Z"
+  },
+  {
+    "analysisId": "f500c514-4663-4226-9720-201f32596b89",
+    "userId": "336c09da-53e1-4498-a3ac-68dd5feeea68",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:15:36.476Z"
+  },
+  {
+    "analysisId": "31b2e713-71b4-4770-bb25-3486f2b517db",
+    "userId": "336c09da-53e1-4498-a3ac-68dd5feeea68",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:15:55.345Z"
+  },
+  {
+    "analysisId": "8d32a259-3702-4a28-a416-be6eeb23bedf",
+    "userId": "7e125ee8-76c0-4a19-8a71-e6a7ef1c2371",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:20:49.536Z"
+  },
+  {
+    "analysisId": "006eeb3e-246f-4a05-b36c-ed35a8021c15",
+    "userId": "af7648a7-11cf-4843-8f4f-63d789555410",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:32:08.007Z"
+  },
+  {
+    "analysisId": "f16eaefb-055b-497e-9792-33d97d90a4a1",
+    "userId": "70e5f8b9-029a-4e80-84d4-387c5e4cab70",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:42:12.371Z"
+  },
+  {
+    "analysisId": "65031a0e-27a5-4423-80b5-4f2f007ea46c",
+    "userId": "70e5f8b9-029a-4e80-84d4-387c5e4cab70",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:44:07.511Z"
+  },
+  {
+    "analysisId": "a48b28f0-53ee-484f-8511-c075f9d37939",
+    "userId": "70e5f8b9-029a-4e80-84d4-387c5e4cab70",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:44:07.526Z"
+  },
+  {
+    "analysisId": "2a1ac8db-1531-4079-b309-0411cef99679",
+    "userId": "70e5f8b9-029a-4e80-84d4-387c5e4cab70",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:44:58.537Z"
+  },
+  {
+    "analysisId": "02c2d699-6963-430f-b130-90be0b40d3f2",
+    "userId": "70e5f8b9-029a-4e80-84d4-387c5e4cab70",
+    "extractedSkills": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "R",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "MongoDB",
+      "Git",
+      "TensorFlow",
+      "Pandas",
+      "NumPy"
+    ],
+    "missingSkills": [
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "OOP",
+      "REST API",
+      "Testing",
+      "Agile"
+    ],
+    "skillMatch": 30,
+    "recommendations": [
+      {
+        "skill": "JavaScript",
+        "priority": "high",
+        "resources": [
+          "Coursera: JavaScript Specialization",
+          "Udemy: Complete JavaScript Course",
+          "Official JavaScript Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Data Structures",
+        "priority": "high",
+        "resources": [
+          "Coursera: Data Structures Specialization",
+          "Udemy: Complete Data Structures Course",
+          "Official Data Structures Documentation"
+        ],
+        "estimatedTime": "1-2 months"
+      },
+      {
+        "skill": "Algorithms",
+        "priority": "medium",
+        "resources": [
+          "Coursera: Algorithms Specialization",
+          "Udemy: Complete Algorithms Course",
+          "Official Algorithms Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "OOP",
+        "priority": "medium",
+        "resources": [
+          "Coursera: OOP Specialization",
+          "Udemy: Complete OOP Course",
+          "Official OOP Documentation"
+        ],
+        "estimatedTime": "2-3 months"
+      },
+      {
+        "skill": "REST API",
+        "priority": "low",
+        "resources": [
+          "Coursera: REST API Specialization",
+          "Udemy: Complete REST API Course",
+          "Official REST API Documentation"
+        ],
+        "estimatedTime": "3-6 months"
+      }
+    ],
+    "createdAt": "2026-01-01T06:57:15.617Z"
+  }
+]

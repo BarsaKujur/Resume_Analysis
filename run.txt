@@ -1,0 +1,13 @@
+cd frontend
+npm start
+
+cd backend 
+npm run dev
+
+cd ai-engine
+venv\Scripts\activate
+python api/flask_server.py
+
+
+1. Go to https://rapidapi.com/
+
